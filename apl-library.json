@@ -2,7 +2,7 @@
   "name": "dirsql",
   "package": "dirsql",
   "version": "1.0.0",
-  "title": "مكتبة dirsql — مكتبة dirsql للغة APL للغة APL",
+  "title": "مكتبة dirsql للغة APL",
   "description": "مكتبة dirsql للغة APL. كلمات عربية للغة APL تلف حزمة dirsql.",
   "entry": "dirsql_funcs.py",
   "license": "PSF-2.0",
