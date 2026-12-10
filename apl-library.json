@@ -1,20 +1,20 @@
 {
-  "name": "dirsql",
-  "package": "dirsql",
-  "version": "1.0.0",
-  "title": "مكتبة dirsql للغة APL",
-  "description": "مكتبة dirsql للغة APL. كلمات عربية للغة APL تلف حزمة dirsql.",
-  "entry": "dirsql_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dirsql"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dirsql"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dirsql"
+ "name": "dirsql",
+ "package": "dirsql",
+ "version": "1.0.0",
+ "title": "مكتبة dirsql للغة APL",
+ "description": "فهرسة مجلد محلي في SQL مؤقت بأسماء عربية: تحميل الإضافات ووسائط الإدراج.",
+ "entry": "dirsql_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dirsql"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dirsql"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dirsql"
 }
